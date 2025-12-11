@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: discountedFee\n"
+"POT-Creation-Date: 2024-05-20T10:00:00+00:00\n"
+"PO-Revision-Date: 2024-05-20T10:00:00+00:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.discountedFee.displayName"
+msgstr "Discounted Publication Fee"
+
+msgid "plugins.generic.discountedFee.description"
+msgstr "Allows editors to apply a custom discounted publication fee when requesting payment during editorial decisions."
+
+msgid "plugins.generic.discountedFee.field.label"
+msgstr "Discounted Fee (Optional)"
+
+msgid "plugins.generic.discountedFee.field.description"
+msgstr "Enter a custom amount to override the default publication fee. Leave blank to use the standard fee."
